@@ -1,11 +1,12 @@
 # OctropyCraft
 
-A launcher for **Minecraft: Java Edition** to play in one world with friends, without a server.
+A launcher for **Minecraft: Java Edition** to play in one world with friends, without renting a server.
 
 **[Download the latest version](https://github.com/LarsLagauw/octropycraft-builds/releases/latest)**
 
 - **Mac** (Apple Silicon): the `.dmg`. If the first start is blocked, open System Settings > Privacy & Security and press **Open Anyway**.
 - **Windows** (64-bit): the `-setup.exe`. If a blue screen appears, press **More info**, then **Run anyway**.
+- **Linux** (64-bit): the `.AppImage`. Make it executable (`chmod +x`), then open it. If it says that FUSE is missing, start it with `--appimage-extract-and-run`. It was tried on Arch Linux.
 
 You need your own copy of Minecraft. Open the version you want to play once in the official launcher first.
 
