@@ -1,6 +1,6 @@
 # OctropyCraft
 
-A launcher for **Minecraft: Java Edition** to play in one world with friends, without renting a server.
+A launcher for **Minecraft: Java Edition** to play in one world with your friends. Nobody runs a server: everybody's own computer does a part of it.
 
 **[Download the latest version](https://github.com/LarsLagauw/octropycraft-builds/releases/latest)**
 
